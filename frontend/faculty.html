@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Faculty Management</h1>
+
+        <button onclick="location.href='index.html'">
+            Back to Dashboard
+        </button>
+
+        <h2>Add Faculty</h2>
+
+        <form id="facultyForm">
+            <input type="text" id="name" placeholder="Faculty Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="department" placeholder="Department" required>
+            <input type="text" id="subject" placeholder="Subject" required>
+            <input type="number" id="salary" placeholder="Salary" min="0" required>
+
+            <button type="submit">Add Faculty</button>
+        </form>
+
+        <h2>Search Faculty</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search by name or email"
+        >
+
+        <h2>Faculty List</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Subject</th>
+                    <th>Salary</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="facultyList"></tbody>
+        </table>
+
+    </div>
+
+    <script src="js/faculty.js"></script>
+</body>
+</html>

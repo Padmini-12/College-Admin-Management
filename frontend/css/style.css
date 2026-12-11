@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f4f8;
+    padding: 30px;
+}
+
+.dashboard {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.dashboard h1 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+.dashboard p {
+    margin-bottom: 35px;
+    color: #666;
+}
+
+.dashboard-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+button {
+    background: #243b55;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #41658a;
+}
+
+.container {
+    background: white;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #243b55;
+}
+
+input {
+    padding: 11px;
+    margin: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #243b55;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f2f4f8;
+}
+
+.edit-btn {
+    background: #e09b25;
+}
+
+.delete-btn {
+    background: #d93636;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Management</h1>
+
+        <button onclick="location.href='index.html'">
+            Back to Dashboard
+        </button>
+
+        <h2>Add Student</h2>
+
+        <form id="studentForm">
+            <input type="text" id="name" placeholder="Student Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="department" placeholder="Department" required>
+            <input type="number" id="year" placeholder="Year" min="1" required>
+            <input type="text" id="phone" placeholder="Phone Number" required>
+
+            <button type="submit">Add Student</button>
+        </form>
+
+        <h2>Search Student</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search by name or email"
+        >
+
+        <h2>Student List</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Year</th>
+                    <th>Phone</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList"></tbody>
+        </table>
+
+    </div>
+
+    <script src="js/students.js"></script>
+</body>
+</html>
